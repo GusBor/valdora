@@ -78,4 +78,4 @@ valdora/
 - Troca de presentes entre os dois jogos
 
 ## Autor
-Gustavo · [LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges-159977264)
+Gustavo · [LinkedIn](https://www.linkedin.com/in/gustavo-antunes-borges)
